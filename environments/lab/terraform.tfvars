@@ -58,7 +58,7 @@ subscription_id = "88ef0fcb-d806-4b77-a28f-c199c8f6c35f"
 default_tags = {
     environment = "nonprod"
     #CHANGEME
-    repo = "https://github.com/lspiehler/epic-terraform-lab.git"
+    repo = "https://github.com/lcchienok/odb-terraform-lab.git"
     application = "epic"
 }
 
@@ -298,7 +298,7 @@ windows_vms = {
     hsw = {
         ##Hyperspace Web Servers##
         names = [
-            # "azwu2nhsw001"
+            "azwu2nhsw001"
             # "azwu2nhsw002"
         ] 
         size = "Standard_D2as_v6"
@@ -367,12 +367,13 @@ linux_vms = {
     ODBTST = {
         size = "Standard_D2as_v6"
         names = [
-            "ODBTST"
+            "ODBTST",
+            "ODBPRD"
         ]
         zone = 2
         admin_ssh_key = {
             #CHANGEME
-            public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDQhB7MeUnBiWu4iuPH7WJY8RIkxml8WLaRRCbSFlQ/e/HJHgnKDztPRisIp42YU+wyxugCUJcDMYuJbDHqABbflUxCvMINn8KQnh99+fPyIjSGbJkkqRr9+tUNHh6+w88qVHW0Twu039BsZ3jrVZKO6Ih44wPEqAEs2/REZ4nHYaEDWhHNu6RC33pvrL30Lz6wg7kynaOt5puIE3FbwrO24YTYLMQf9Im/vxOJAB869j4kUO/7d3GfmDCVGfMOn3T4xMPrKElJDgvjP/Hk9YkC+ug4qX8pk+GOrBMBcIeIQlmhJkNcfjsfaJ57Jgn2cbrUkJePL3PlucOlYz2hxUOj"
+            public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCpm9SJTbxJt5dT/e0VbF3zr6NRok22Ru1M7oqBI6SinXzB8CSPvZdm4OSPM58G4RT/JVE50zcTz4O3twBDum7fEeAkPjxUU9XgbuR+WSDn3YtekSMS5YS0NyZwqc7V866NWbgl6sAXQzZ2/eu5yl5/bfRkxLnTHb/NHo1DCmXIZfwxnpkB1+cicFdRVQatXXok16i7kUJVlL+SzhON8YLdoGffgy3T+YFP+hs9yYjxC2fA3aW54pHInqT+ECHAOlxu2eGmshwcZi1SiwDMpn3lZBxCsxsAW/daOiJ/kY09HdI3IxcQ6/X53tRkV/En1F7mxDfPasUb5TwyfM5bL8pt"
         }
         secure_boot_enabled = false
         disable_password_authentication = false

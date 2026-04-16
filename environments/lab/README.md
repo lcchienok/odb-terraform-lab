@@ -15,6 +15,7 @@ terraform -chdir=src plan -var-file="../environments/lab/terraform.tfvars"
 
 # apply
 ```
+$env:TF_VAR_default_password="Loc@lPassw0rd"
 terraform -chdir=src apply -var-file="../environments/lab/terraform.tfvars"
 ```
 
